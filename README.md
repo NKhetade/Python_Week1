@@ -97,20 +97,12 @@ Grade: A
 
 ```text
 Python-Internship/
-│
 ├── README.md
-│
 ├── Week-1/
-│   ├── Python_Basics.ipynb
-│   ├── Simple_Calculator.ipynb
-│   ├── Student_Grade_Calculator.ipynb
-│   │
-│   └── Screenshots/
-│       ├── calculator_output.png
-│       └── marks_output.png
-│
-└── Reports/
-    └── Python_Internship_Week_1_Report.pdf
+   ├── Assignment.ipynb
+   ├── Explanation_for_Python_Basics.ipynb
+   └── Python_Internship1.docx
+
 ```
 
 ## ▶️ How to Run the Programs
